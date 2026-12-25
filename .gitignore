@@ -1,0 +1,27 @@
+﻿# Dependencies
+**/node_modules/
+
+# Build and test output
+**/dist/
+**/.next/
+**/out/
+**/coverage/
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local JSON runtime stores and backups
+**/data/store.json
+**/data/store-backup-*.json
+
+# Backup and temporary files
+**/*.backup-*
+**/*-backups/
+**/encoding-repair-backups/
+**/*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

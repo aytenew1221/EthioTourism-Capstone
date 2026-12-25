@@ -1,33 +1,23 @@
-# EthioTourism Next.js Frontend
+﻿# EthioTourism Capstone
 
-Independent Next.js UI for the EthioTourism platform. The REST API, authentication and PostgreSQL access live in the separate `EthioTourism-NestJS-Backend` project.
+EthioTourism is a tourism management platform for exploring Ethiopian
+destinations and managing bookings, accommodation, transport, payments,
+organizations, and administrative workflows.
 
-## Requirements
+## Project structure
 
-- Node.js 20.9+ (Node 22/24 recommended)
-- NestJS backend running at `http://localhost:3001`
+- `EthioTourism-NextJS-Frontend/` — Next.js frontend
+- `EthioTourism-NestJS-Backend/` — NestJS backend
 
-## Setup
+## Persistence
 
-```powershell
-Copy-Item .env.example .env.local
-npm install
-npm run dev
-```
+The capstone backend uses file-based JSON persistence. It does not require
+PostgreSQL for its intended JSON-store configuration.
 
-Open `http://localhost:3000`.
+Local runtime stores and environment files are excluded from Git.
 
-## Backend connection
+## Development
 
-Set `BACKEND_URL` in `.env.local` to the NestJS server origin (no `/api` suffix). `next.config.mjs` proxies browser `/api/*` requests to NestJS, preserving same-origin session cookies. Server-rendered pages use the same backend origin and forward the incoming session cookie.
+Install dependencies separately inside each project directory.
 
-For deployment, set `BACKEND_URL` to the private/reachable NestJS API origin at build/runtime. Do not put database credentials or `SESSION_SECRET` in the frontend environment.
-
-## Included
-
-- Next.js App Router pages and layouts
-- React UI components
-- Static destination content and public images
-- Server-side NestJS session lookup helper
-
-No Next.js API handlers, Prisma client, database schema, or database credentials are included in this frontend package.
+See the README in each project folder for its specific instructions.
